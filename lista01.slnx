@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="ConsoleApp1/ConsoleApp1.csproj" />
+  <Project Path="ex03/ex03.csproj" />
+  <Project Path="ex05/ex05.csproj" />
+</Solution>
